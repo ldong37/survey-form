@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech & AI Trends 2026 Survey</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+ 
+<body>
+ 
+    <header>
+        <h1>Tech Survey 2026</h1>
+        <p>Consumer Technology & AI Survey</p>
+    </header>
+ 
+    <main>
+ 
+        <section class="form-container">
+ 
+            <form id="registrationForm" action="httpbin.org/post" method="POST" novalidate>
+ 
+                <h2>Share Your Feedback</h2>
+ 
+                <div class="form-group">
+                    <label for="fullname">User's Name *</label>
+                    <input
+                        type="text"
+                        id="fullname"
+                        required
+                        minlength="3">
+                    <small class="error"></small>
+                </div>
+ 
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input
+                        type="email"
+                        id="email"
+                        required>
+                    <small class="error"></small>
+                </div>
+ 
+                <div class="form-group">
+                    <label for="phone">Contact Phone Number *</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="204-555-1234"
+                        required>
+                    <small class="error"></small>
+                </div>
+ 
+                <div class="form-group">
+                    <label for="age"> Age *</label>
+                    <input
+                        type="number"
+                        id="age"
+                        min="16"
+                        max="100"
+                        required>
+                    <small class="error"></small>
+                </div>
+ 
+                <div class="form-group">
+                    <label for="eventType">Primary AI Tool Used *</label>
+                    <select id="eventType" required>
+                        <option value="">Choose an option</option>
+                        <option>Chat GPT</option>
+                        <option>AI Image Generators</option>
+                        <option>Automated Code Assistants</option>
+                        <option>Voice Assistants</option>
+                    </select>
+                    <small class="error"></small>
+                </div>
+ 
+                <div class="form-group">
+                    <label for="experience">Daily Tech Usage Level *</label>
+                    <select id="experience" required>
+                        <option value="">Select Level</option>
+                        <option>Casual User</option>
+                        <option>Power User</option>
+                        <option>Professional</option>
+                    </select>
+                    <small class="error"></small>
+                </div>
+ 
+                <fieldset>
+                    <legend>Preferred Device for Work</legend>
+ 
+                    <label>
+                        <input type="radio" name="diet" value="Desktop-Laptop" checked>
+                        Desktop / Laptop
+                    </label>
+ 
+                    <label>
+                        <input type="radio" name="diet" value="Tablet-iPad">
+                        Tablet / iPad
+                    </label>
+ 
+                    <label>
+                        <input type="radio" name="diet" value="Mobile Smartphone">
+                        Mobile Smartphone
+                    </label>
+                </fieldset>
+ 
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">
+                        I agree to the Terms and Conditions *
+                    </label>
+                </div>
+ 
+                <small id="termsError" class="error"></small>
+ 
+                <button type="submit">
+                    Submit Survey Responses
+                </button>
+ 
+                <div id="successMessage"></div>
+ 
+            </form>
+ 
+        </section>
+ 
+    </main>
+ 
+    <script src="script.js"></script>
+ 
+</body>
+</html>
